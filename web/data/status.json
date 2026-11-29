@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T11:18:55.227348+00:00",
+  "generated_at": "2026-11-29T10:28:05.405505+00:00",
   "station_count": 52,
   "record_count": 1140,
   "latest_date": "2026-11-27",
-  "last_collection_at": "2026-11-28T10:31:18.088881+00:00",
-  "last_collection_state": "validation_complete",
+  "last_collection_at": "2026-11-29T10:28:05.217988+00:00",
+  "last_collection_state": "needs_review",
   "conflict_count": 0,
   "dataset_sha256": "52f38c5946c9039ecd4a4252a5668f676b7622b698a9bbbef84c76025ead4f93",
   "message": "日雨量采用源站“昨日降水量”，按采集时北京时间的前一天标注日期；具体起止时刻未另行推定。"
