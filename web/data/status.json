@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T10:27:23.302550+00:00",
+  "generated_at": "2026-12-06T11:21:06.599832+00:00",
   "station_count": 52,
   "record_count": 1451,
   "latest_date": "2026-12-05",
-  "last_collection_at": "2026-12-06T10:27:23.134874+00:00",
+  "last_collection_at": "2026-12-06T11:21:06.287395+00:00",
   "last_collection_state": "needs_review",
   "conflict_count": 0,
   "dataset_sha256": "83395312310d56b2e10287a54b6c52762fe32850ef31f067df2cca80c566899f",
